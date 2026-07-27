@@ -1,0 +1,11 @@
+@import url("./app/site.css");
+
+/* GitHub Pages-safe asset path */
+.hero-bg{
+  background:
+    linear-gradient(90deg,#04121df2 0%,#04121dc2 36%,#04121d14 72%),
+    url("./public/hero-logistics.png") center/cover;
+}
+
+.icon{font-size:24px;line-height:1}
+.arrow{font-size:18px}
