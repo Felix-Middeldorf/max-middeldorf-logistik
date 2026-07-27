@@ -8,6 +8,7 @@
     "start": "vinext start"
   },
   "dependencies": {
+    "@vitejs/plugin-rsc": "latest",
     "lucide-react": "^0.468.0",
     "vinext": "latest",
     "react": "^19.0.0",
